@@ -10,6 +10,7 @@ IT / platform ops portfolio — monitoring signals, triage, IaC labs, and incide
 | [python-log-triage](https://github.com/cutterofstones/python-log-triage) | Python CLI log triage with unit tests + `--fail-on-error` |
 | [terraform-aws-lab](https://github.com/cutterofstones/terraform-aws-lab) | Terraform module: private versioned S3 (validate in CI) |
 | [incident-runbooks](https://github.com/cutterofstones/incident-runbooks) | IR / backup-failure runbook templates + sanity check |
+| [http-health-checker](https://github.com/cutterofstones/http-health-checker) | Synthetic URL checks: status + latency, exit 0/1 |
 
 Each repo has a README with **when you’d use this**, how to run it, and **GitHub Actions CI** on every push to `main`.
 

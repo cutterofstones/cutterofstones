@@ -1,4 +1,4 @@
-# Matthew Gray (`cutterofstones`)
+# cutterofstones
 
 IT / platform ops portfolio — monitoring signals, triage, remediation, IaC labs, and incident process. Built to show habits used on the job: **read a signal → decide → act → verify**, with tests and CI.
 
@@ -36,8 +36,8 @@ Each repo has a README with **when you’d use this**, how to run it, and **GitH
 
 ## Focus
 
-Remote-friendly ops / SRE-shaped work: monitoring, backups, log triage, data remediation, infra-as-code, and calm incident process — not frontline helpdesk.
+Ops / SRE-shaped work: monitoring, backups, log triage, data remediation, infra-as-code, and calm incident process — not frontline helpdesk.
 
 ## Note
 
-Lab/portfolio demos only — sanitised samples, not production tooling from any employer.
+Lab/portfolio demos only — sanitized samples, not production tooling from any employer.

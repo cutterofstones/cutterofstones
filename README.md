@@ -12,7 +12,7 @@ IT / platform ops portfolio - monitoring signals, triage, IaC labs, and incident
 | [incident-runbooks](https://github.com/cutterofstones/incident-runbooks) | IR / backup-failure runbook templates + sanity check |
 | [http-health-checker](https://github.com/cutterofstones/http-health-checker) | Synthetic URL checks: status + latency, exit 0/1 |
 | [cert-expiry-checker](https://github.com/cutterofstones/cert-expiry-checker) | TLS cert expiry for hosts/PEMs vs day threshold, exit 0/1 |
-| [ops-compose-lab](https://github.com/cutterofstones/ops-compose-lab) | Compose mini-stack: /health service + synthetic check + CI |
+| [ops-compose-lab](https://github.com/cutterofstones/ops-compose-lab) | Compose + observability: /health, /metrics, alert rules, CI |
 
 Each repo has a README with **when you’d use this**, how to run it, and **GitHub Actions CI** on every push to `main`.
 

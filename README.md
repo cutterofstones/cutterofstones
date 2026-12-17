@@ -18,6 +18,13 @@ IT / platform ops portfolio — monitoring signals, triage, remediation, IaC lab
 |------|----------------------|
 | [sql-remediation-lab](https://github.com/cutterofstones/sql-remediation-lab) | SQL firefighting: detect → dry-run → apply → verify (SQLite lab) |
 
+
+## Identity / access
+
+| Repo | What it demonstrates |
+|------|----------------------|
+| [identity-audit-lab](https://github.com/cutterofstones/identity-audit-lab) | AD/M365-style control checks on sanitised exports (MFA, privilege, stale/licensed) |
+
 ## Infra / process
 
 | Repo | What it demonstrates |

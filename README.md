@@ -36,7 +36,7 @@ Each repo has a README with **when you’d use this**, how to run it, and **GitH
 
 ## Focus
 
-Ops / SRE-shaped work: monitoring, backups, log triage, data remediation, infra-as-code, and calm incident process — not frontline helpdesk.
+Ops / SRE-shaped work: monitoring, backups, log triage, data remediation, infra-as-code.
 
 ## Note
 

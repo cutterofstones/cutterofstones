@@ -1,6 +1,6 @@
-# (`cutterofstones`)
+# cutterofstones
 
-IT / platform ops portfolio — monitoring signals, triage, IaC labs, and incident process. Built to show the habits used on the job: **read a signal → decide → exit clearly**, with tests and CI.
+IT / platform ops portfolio - monitoring signals, triage, IaC labs, and incident process. Built to show the habits used on the job: **read a signal → decide → exit clearly**, with tests and CI.
 
 ## Ops repos
 

@@ -11,6 +11,7 @@ IT / platform ops portfolio — monitoring signals, triage, IaC labs, and incide
 | [terraform-aws-lab](https://github.com/cutterofstones/terraform-aws-lab) | Terraform module: private versioned S3 (validate in CI) |
 | [incident-runbooks](https://github.com/cutterofstones/incident-runbooks) | IR / backup-failure runbook templates + sanity check |
 | [http-health-checker](https://github.com/cutterofstones/http-health-checker) | Synthetic URL checks: status + latency, exit 0/1 |
+| [cert-expiry-checker](https://github.com/cutterofstones/cert-expiry-checker) | TLS cert expiry for hosts/PEMs vs day threshold, exit 0/1 |
 
 Each repo has a README with **when you’d use this**, how to run it, and **GitHub Actions CI** on every push to `main`.
 
